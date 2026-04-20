@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "deepredact"
+version = "0.1.0"
+description = "Recursively redact secrets from nested Python data before logging or serialization."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "MartiAble", email = "MartiAble@users.noreply.github.com" }
+]
+requires-python = ">=3.9"
+keywords = ["logging", "security", "redaction", "secrets", "privacy"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.urls]
+Homepage = "https://github.com/MartiAble/deepredact"
+Repository = "https://github.com/MartiAble/deepredact"
+Issues = "https://github.com/MartiAble/deepredact/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/deepredact"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
